@@ -16,3 +16,12 @@ module "nodes" {
 output "node_count" {
   value = module.nodes.node_count
 }
+
+variable "label" {
+  type    = string
+  default = "none"
+}
+
+output "label" {
+  value = var.label
+}
