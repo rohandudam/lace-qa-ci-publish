@@ -1,0 +1,9 @@
+apiVersion: '1'
+axis: module
+author: qa-inviter-2535
+name: cluster
+version: v1.0.0
+displayName: QA cluster
+configSchema: {}
+bundle:
+  system: aws
