@@ -1,0 +1,15 @@
+name: publish
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  id-token: write          # required: every publish is verified by GitHub's OIDC token
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lace-cloud/registry-publish@v1
+        with:
+          organization: qa-inviter-2535   # your Lace org slug
